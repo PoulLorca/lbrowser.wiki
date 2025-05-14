@@ -1,5 +1,3 @@
-## Ways to Contribute
-
 LBrowser is a community-supported, open-source project, and any form of contribution is highly valued and appreciated.
 
 Simply by **using LBrowser** and finding it helpful, you are already making a significant contribution! Knowing that the project serves its purpose and benefits users is incredibly motivating.
